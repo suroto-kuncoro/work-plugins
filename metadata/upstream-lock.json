@@ -3,7 +3,7 @@
   "base": "83d6b333806148cd578fdd648a76f4726f7abc4f",
   "repositories": {
     "affaan-m/ECC": {
-      "commit": "5c9d7b2f71b99dfc99c86f7a1cca25ac32156ff9",
+      "commit": "229a81add4eb409e1f2ad102782ebcb6a29530ae",
       "license": "MIT"
     },
     "anthropics/knowledge-work-plugins": {
@@ -11,7 +11,7 @@
       "license": "Apache-2.0"
     },
     "google-labs-code/stitch-skills": {
-      "commit": "10b1e077b1f59054af29a3bce87988741f4784e3",
+      "commit": "5f0a59a4b58fd4e1eac60b95447bfb8005412902",
       "license": "Apache-2.0"
     },
     "humanlayer/skills": {
@@ -23,7 +23,7 @@
       "license": "Apache-2.0"
     },
     "mattpocock/skills": {
-      "commit": "349eb107553f051004ac8fb48323ba4e0e804193",
+      "commit": "558baad362af1352fb24c7998d758ba15ed8d581",
       "license": "MIT"
     }
   },
@@ -168,7 +168,7 @@
     "mattpocock/skills/skills/engineering/codebase-design/SKILL.md": "2c20617f87ec8af6a434859f381b2f061a69b530444e74eb39e78bb016a6d1e2",
     "mattpocock/skills/skills/engineering/diagnosing-bugs/SKILL.md": "849198df88cdb65fd0d97236604c1fca7ff2f22d2f705f9724a800d0266b118d",
     "mattpocock/skills/skills/engineering/domain-modeling/SKILL.md": "d0ad21ef16c6d77ef309b24916c4a0fa38f54fed61b9ec07d31e6f26ac967092",
-    "mattpocock/skills/skills/engineering/implement/SKILL.md": "8985000d99a4634448f5c82000ef67e65aee9502355a9b90d0b4bc45207b3edb",
+    "mattpocock/skills/skills/engineering/implement/SKILL.md": "0e058861263cb768724e3bbe1a768e10e414268a3a3c617911cd9a8674f6ab69",
     "mattpocock/skills/skills/engineering/implement-spec/SKILL.md": "345e208863ad4a5404e0a323b2db3b1d974993e1e9f1c49b3044e835a75d3db0",
     "mattpocock/skills/skills/engineering/pr/SKILL.md": "ab63f1cf78647389edcd386c9427c5dfca27ed2836930c24773ffee834c19bcd",
     "mattpocock/skills/skills/engineering/prototype/SKILL.md": "04a5df3294f0af9d45607555c356cb80853ae13c6e93cfa5eb7eb8f8e22aff7a",
@@ -667,6 +667,6 @@
   },
   "revisions": {
     "suroto-kuncoro/work-plugins/productivity/skills/prompt-enhancer/SKILL.md": "99c6822e26936163e96b509afedf8f915f8890e6",
-    "affaan-m/ECC/skills/verification-loop/SKILL.md": "794513ac4b188d2bca645a9e44e258c89c8ba92e"
+    "mattpocock/skills/skills/engineering/domain-modeling/SKILL.md": "349eb107553f051004ac8fb48323ba4e0e804193"
   }
 }

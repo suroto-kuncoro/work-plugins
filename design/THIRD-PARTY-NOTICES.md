@@ -58,7 +58,7 @@ SOFTWARE.
 
 ## google-labs-code/stitch-skills
 
-The design extract-design-md skill is modified from [Stitch extract-design-md](https://github.com/google-labs-code/stitch-skills/blob/10b1e077b1f59054af29a3bce87988741f4784e3/plugins/stitch-design/skills/extract-design-md/SKILL.md), licensed under the Apache License 2.0. The full license text ships with the skill in `design/skills/extract-design-md/LICENSE`. The upstream repository has no NOTICE file. SKILL.md carries the upstream text with a local header, recorded in its first comment; the tool-neutral output paths and hand-off steps live in `knowledge-base/rules/`, which the design plugin's hook adds when the skill runs. The script, tests, references and example are unmodified.
+The design extract-design-md skill is modified from [Stitch extract-design-md](https://github.com/google-labs-code/stitch-skills/blob/5f0a59a4b58fd4e1eac60b95447bfb8005412902/plugins/stitch-design/skills/extract-design-md/SKILL.md), licensed under the Apache License 2.0. The full license text ships with the skill in `design/skills/extract-design-md/LICENSE`. The upstream repository has no NOTICE file. SKILL.md carries the upstream text with a local header, recorded in its first comment; the tool-neutral output paths and hand-off steps live in `knowledge-base/rules/`, which the design plugin's hook adds when the skill runs. The script, tests, references and example are unmodified.
 
 ## HumanLayer
 
@@ -90,9 +90,9 @@ SOFTWARE.
 
 ## Adapted guidance in this plugin
 
-- [design/accessibility-review](skills/accessibility-review/SKILL.md) — extended - [ECC · accessibility](https://github.com/affaan-m/ECC/blob/5c9d7b2f71b99dfc99c86f7a1cca25ac32156ff9/skills/accessibility/SKILL.md)
-- [design/frontend-design-direction](skills/frontend-design-direction/SKILL.md) — adapted - [ECC · frontend-design-direction](https://github.com/affaan-m/ECC/blob/5c9d7b2f71b99dfc99c86f7a1cca25ac32156ff9/skills/frontend-design-direction/SKILL.md)
-- [design/motion-foundations](skills/motion-foundations/SKILL.md) — copied - [ECC · motion-foundations](https://github.com/affaan-m/ECC/blob/5c9d7b2f71b99dfc99c86f7a1cca25ac32156ff9/skills/motion-foundations/SKILL.md)
-- [design/motion-patterns](skills/motion-patterns/SKILL.md) — copied - [ECC · motion-patterns](https://github.com/affaan-m/ECC/blob/5c9d7b2f71b99dfc99c86f7a1cca25ac32156ff9/skills/motion-patterns/SKILL.md)
-- [design/motion-advanced](skills/motion-advanced/SKILL.md) — copied - [ECC · motion-advanced](https://github.com/affaan-m/ECC/blob/5c9d7b2f71b99dfc99c86f7a1cca25ac32156ff9/skills/motion-advanced/SKILL.md)
-- [design/extract-design-md](skills/extract-design-md/SKILL.md) — extended - [Stitch · extract-design-md](https://github.com/google-labs-code/stitch-skills/blob/10b1e077b1f59054af29a3bce87988741f4784e3/plugins/stitch-design/skills/extract-design-md/SKILL.md)
+- [design/accessibility-review](skills/accessibility-review/SKILL.md) — extended - [ECC · accessibility](https://github.com/affaan-m/ECC/blob/229a81add4eb409e1f2ad102782ebcb6a29530ae/skills/accessibility/SKILL.md)
+- [design/frontend-design-direction](skills/frontend-design-direction/SKILL.md) — adapted - [ECC · frontend-design-direction](https://github.com/affaan-m/ECC/blob/229a81add4eb409e1f2ad102782ebcb6a29530ae/skills/frontend-design-direction/SKILL.md)
+- [design/motion-foundations](skills/motion-foundations/SKILL.md) — copied - [ECC · motion-foundations](https://github.com/affaan-m/ECC/blob/229a81add4eb409e1f2ad102782ebcb6a29530ae/skills/motion-foundations/SKILL.md)
+- [design/motion-patterns](skills/motion-patterns/SKILL.md) — copied - [ECC · motion-patterns](https://github.com/affaan-m/ECC/blob/229a81add4eb409e1f2ad102782ebcb6a29530ae/skills/motion-patterns/SKILL.md)
+- [design/motion-advanced](skills/motion-advanced/SKILL.md) — copied - [ECC · motion-advanced](https://github.com/affaan-m/ECC/blob/229a81add4eb409e1f2ad102782ebcb6a29530ae/skills/motion-advanced/SKILL.md)
+- [design/extract-design-md](skills/extract-design-md/SKILL.md) — extended - [Stitch · extract-design-md](https://github.com/google-labs-code/stitch-skills/blob/5f0a59a4b58fd4e1eac60b95447bfb8005412902/plugins/stitch-design/skills/extract-design-md/SKILL.md)

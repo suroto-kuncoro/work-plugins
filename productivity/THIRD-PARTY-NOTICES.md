@@ -86,8 +86,8 @@ SOFTWARE.
 
 ## Adapted guidance in this plugin
 
-- [productivity/decision-interview](skills/decision-interview/SKILL.md) — adapted - [Matt · grilling](https://github.com/mattpocock/skills/blob/349eb107553f051004ac8fb48323ba4e0e804193/skills/productivity/grilling/SKILL.md)
-- [productivity/handoff](skills/handoff/SKILL.md) — adapted - [Matt · handoff](https://github.com/mattpocock/skills/blob/349eb107553f051004ac8fb48323ba4e0e804193/skills/productivity/handoff/SKILL.md)
-- [productivity/planning](skills/planning/SKILL.md) — adapted - [ECC · agentic-engineering](https://github.com/affaan-m/ECC/blob/5c9d7b2f71b99dfc99c86f7a1cca25ac32156ff9/skills/agentic-engineering/SKILL.md)
-- [productivity/teach](skills/teach/SKILL.md) — adapted - [Matt · teach](https://github.com/mattpocock/skills/blob/349eb107553f051004ac8fb48323ba4e0e804193/skills/productivity/teach/SKILL.md)
-- [productivity/to-questionnaire](skills/to-questionnaire/SKILL.md) — adapted - [Matt · to-questionnaire](https://github.com/mattpocock/skills/blob/349eb107553f051004ac8fb48323ba4e0e804193/skills/productivity/to-questionnaire/SKILL.md)
+- [productivity/decision-interview](skills/decision-interview/SKILL.md) — adapted - [Matt · grilling](https://github.com/mattpocock/skills/blob/558baad362af1352fb24c7998d758ba15ed8d581/skills/productivity/grilling/SKILL.md)
+- [productivity/handoff](skills/handoff/SKILL.md) — adapted - [Matt · handoff](https://github.com/mattpocock/skills/blob/558baad362af1352fb24c7998d758ba15ed8d581/skills/productivity/handoff/SKILL.md)
+- [productivity/planning](skills/planning/SKILL.md) — adapted - [ECC · agentic-engineering](https://github.com/affaan-m/ECC/blob/229a81add4eb409e1f2ad102782ebcb6a29530ae/skills/agentic-engineering/SKILL.md)
+- [productivity/teach](skills/teach/SKILL.md) — adapted - [Matt · teach](https://github.com/mattpocock/skills/blob/558baad362af1352fb24c7998d758ba15ed8d581/skills/productivity/teach/SKILL.md)
+- [productivity/to-questionnaire](skills/to-questionnaire/SKILL.md) — adapted - [Matt · to-questionnaire](https://github.com/mattpocock/skills/blob/558baad362af1352fb24c7998d758ba15ed8d581/skills/productivity/to-questionnaire/SKILL.md)

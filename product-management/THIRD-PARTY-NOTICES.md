@@ -86,6 +86,6 @@ SOFTWARE.
 
 ## Adapted guidance in this plugin
 
-- [product-management/sprint-planning](skills/sprint-planning/SKILL.md) — extended - [Matt · to-tickets](https://github.com/mattpocock/skills/blob/349eb107553f051004ac8fb48323ba4e0e804193/skills/engineering/to-tickets/SKILL.md)
-- [product-management/wayfinder](skills/wayfinder/SKILL.md) — adapted - [Matt · wayfinder](https://github.com/mattpocock/skills/blob/349eb107553f051004ac8fb48323ba4e0e804193/skills/engineering/wayfinder/SKILL.md)
-- [product-management/write-spec](skills/write-spec/SKILL.md) — extended - [Matt · to-spec](https://github.com/mattpocock/skills/blob/349eb107553f051004ac8fb48323ba4e0e804193/skills/engineering/to-spec/SKILL.md), [ECC · product-capability](https://github.com/affaan-m/ECC/blob/5c9d7b2f71b99dfc99c86f7a1cca25ac32156ff9/skills/product-capability/SKILL.md)
+- [product-management/sprint-planning](skills/sprint-planning/SKILL.md) — extended - [Matt · to-tickets](https://github.com/mattpocock/skills/blob/558baad362af1352fb24c7998d758ba15ed8d581/skills/engineering/to-tickets/SKILL.md)
+- [product-management/wayfinder](skills/wayfinder/SKILL.md) — adapted - [Matt · wayfinder](https://github.com/mattpocock/skills/blob/558baad362af1352fb24c7998d758ba15ed8d581/skills/engineering/wayfinder/SKILL.md)
+- [product-management/write-spec](skills/write-spec/SKILL.md) — extended - [Matt · to-spec](https://github.com/mattpocock/skills/blob/558baad362af1352fb24c7998d758ba15ed8d581/skills/engineering/to-spec/SKILL.md), [ECC · product-capability](https://github.com/affaan-m/ECC/blob/229a81add4eb409e1f2ad102782ebcb6a29530ae/skills/product-capability/SKILL.md)

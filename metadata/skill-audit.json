@@ -24,7 +24,7 @@
   },
   "description_tokens": 4923,
   "automatic_description_tokens": 4856,
-  "guide_tokens": 204811,
+  "guide_tokens": 204806,
   "long_descriptions": [
     "data/data-context-extractor"
   ],
@@ -114,7 +114,7 @@
       "status": "extended",
       "registry_status": "extended",
       "comparison_base": "mattpocock/skills/skills/engineering/retro/SKILL.md",
-      "commit": "349eb107553f051004ac8fb48323ba4e0e804193",
+      "commit": "558baad362af1352fb24c7998d758ba15ed8d581",
       "origins": [
         "mattpocock/skills/skills/engineering/retro/SKILL.md"
       ],
@@ -164,7 +164,7 @@
       "status": "extended",
       "registry_status": "extended",
       "comparison_base": "affaan-m/ECC/skills/skill-stocktake/SKILL.md",
-      "commit": "5c9d7b2f71b99dfc99c86f7a1cca25ac32156ff9",
+      "commit": "229a81add4eb409e1f2ad102782ebcb6a29530ae",
       "origins": [
         "affaan-m/ECC/skills/skill-stocktake/SKILL.md"
       ],
@@ -230,7 +230,7 @@
       "status": "extended",
       "registry_status": "extended",
       "comparison_base": "mattpocock/skills/skills/productivity/writing-for-agents/SKILL.md",
-      "commit": "349eb107553f051004ac8fb48323ba4e0e804193",
+      "commit": "558baad362af1352fb24c7998d758ba15ed8d581",
       "origins": [
         "mattpocock/skills/skills/productivity/writing-for-agents/SKILL.md",
         "mattpocock/skills/skills/productivity/writing-for-agents/SKILL-MECHANICS.md"
@@ -651,7 +651,7 @@
       "status": "extended",
       "registry_status": "extended",
       "comparison_base": "affaan-m/ECC/skills/pytorch-patterns/SKILL.md",
-      "commit": "5c9d7b2f71b99dfc99c86f7a1cca25ac32156ff9",
+      "commit": "229a81add4eb409e1f2ad102782ebcb6a29530ae",
       "origins": [
         "affaan-m/ECC/skills/pytorch-patterns/SKILL.md"
       ],
@@ -715,7 +715,7 @@
       "status": "extended",
       "registry_status": "extended",
       "comparison_base": "affaan-m/ECC/skills/recsys-pipeline-architect/SKILL.md",
-      "commit": "5c9d7b2f71b99dfc99c86f7a1cca25ac32156ff9",
+      "commit": "229a81add4eb409e1f2ad102782ebcb6a29530ae",
       "origins": [
         "affaan-m/ECC/skills/recsys-pipeline-architect/SKILL.md"
       ],
@@ -860,7 +860,7 @@
       "status": "extended",
       "registry_status": "extended",
       "comparison_base": "affaan-m/ECC/skills/regex-vs-llm-structured-text/SKILL.md",
-      "commit": "5c9d7b2f71b99dfc99c86f7a1cca25ac32156ff9",
+      "commit": "229a81add4eb409e1f2ad102782ebcb6a29530ae",
       "origins": [
         "affaan-m/ECC/skills/regex-vs-llm-structured-text/SKILL.md"
       ],
@@ -1212,7 +1212,7 @@
       "status": "extended",
       "registry_status": "extended",
       "comparison_base": "affaan-m/ECC/skills/frontend-design-direction/SKILL.md",
-      "commit": "5c9d7b2f71b99dfc99c86f7a1cca25ac32156ff9",
+      "commit": "229a81add4eb409e1f2ad102782ebcb6a29530ae",
       "origins": [
         "affaan-m/ECC/skills/frontend-design-direction/SKILL.md",
         "affaan-m/ECC/skills/frontend-design-direction/scripts/check-evidence.js"
@@ -1251,7 +1251,7 @@
       "status": "upstream",
       "registry_status": "unchanged",
       "comparison_base": "affaan-m/ECC/skills/motion-foundations/SKILL.md",
-      "commit": "5c9d7b2f71b99dfc99c86f7a1cca25ac32156ff9",
+      "commit": "229a81add4eb409e1f2ad102782ebcb6a29530ae",
       "origins": [
         "affaan-m/ECC/skills/motion-foundations/SKILL.md"
       ],
@@ -1279,7 +1279,7 @@
       "status": "upstream",
       "registry_status": "unchanged",
       "comparison_base": "affaan-m/ECC/skills/motion-patterns/SKILL.md",
-      "commit": "5c9d7b2f71b99dfc99c86f7a1cca25ac32156ff9",
+      "commit": "229a81add4eb409e1f2ad102782ebcb6a29530ae",
       "origins": [
         "affaan-m/ECC/skills/motion-patterns/SKILL.md"
       ],
@@ -1307,7 +1307,7 @@
       "status": "upstream",
       "registry_status": "unchanged",
       "comparison_base": "affaan-m/ECC/skills/motion-advanced/SKILL.md",
-      "commit": "5c9d7b2f71b99dfc99c86f7a1cca25ac32156ff9",
+      "commit": "229a81add4eb409e1f2ad102782ebcb6a29530ae",
       "origins": [
         "affaan-m/ECC/skills/motion-advanced/SKILL.md"
       ],
@@ -1423,7 +1423,7 @@
       "status": "extended",
       "registry_status": "extended",
       "comparison_base": "affaan-m/ECC/skills/api-design/SKILL.md",
-      "commit": "5c9d7b2f71b99dfc99c86f7a1cca25ac32156ff9",
+      "commit": "229a81add4eb409e1f2ad102782ebcb6a29530ae",
       "origins": [
         "affaan-m/ECC/skills/api-design/SKILL.md"
       ],
@@ -1514,7 +1514,7 @@
       "status": "extended",
       "registry_status": "extended",
       "comparison_base": "affaan-m/ECC/skills/benchmark/SKILL.md",
-      "commit": "5c9d7b2f71b99dfc99c86f7a1cca25ac32156ff9",
+      "commit": "229a81add4eb409e1f2ad102782ebcb6a29530ae",
       "origins": [
         "affaan-m/ECC/skills/benchmark/SKILL.md"
       ],
@@ -1616,7 +1616,7 @@
       "status": "upstream",
       "registry_status": "unchanged",
       "comparison_base": "mattpocock/skills/skills/engineering/pr/SKILL.md",
-      "commit": "349eb107553f051004ac8fb48323ba4e0e804193",
+      "commit": "558baad362af1352fb24c7998d758ba15ed8d581",
       "origins": [
         "mattpocock/skills/skills/engineering/pr/SKILL.md",
         "mattpocock/skills/skills/engineering/pr/CREDITS.md",
@@ -1646,7 +1646,7 @@
       "status": "upstream",
       "registry_status": "unchanged",
       "comparison_base": "affaan-m/ECC/skills/conventional-commit-review/SKILL.md",
-      "commit": "5c9d7b2f71b99dfc99c86f7a1cca25ac32156ff9",
+      "commit": "229a81add4eb409e1f2ad102782ebcb6a29530ae",
       "origins": [
         "affaan-m/ECC/skills/conventional-commit-review/SKILL.md"
       ],
@@ -1674,7 +1674,7 @@
       "status": "extended",
       "registry_status": "extended",
       "comparison_base": "affaan-m/ECC/skills/contract-first/SKILL.md",
-      "commit": "5c9d7b2f71b99dfc99c86f7a1cca25ac32156ff9",
+      "commit": "229a81add4eb409e1f2ad102782ebcb6a29530ae",
       "origins": [
         "affaan-m/ECC/skills/contract-first/SKILL.md"
       ],
@@ -1710,7 +1710,7 @@
       "status": "extended",
       "registry_status": "extended",
       "comparison_base": "affaan-m/ECC/skills/database-migrations/SKILL.md",
-      "commit": "5c9d7b2f71b99dfc99c86f7a1cca25ac32156ff9",
+      "commit": "229a81add4eb409e1f2ad102782ebcb6a29530ae",
       "origins": [
         "affaan-m/ECC/skills/database-migrations/SKILL.md",
         "affaan-m/ECC/skills/database-migrations/examples/postgres-column-rename.sql",
@@ -1876,7 +1876,7 @@
       "status": "extended",
       "registry_status": "extended",
       "comparison_base": "mattpocock/skills/skills/engineering/implement/SKILL.md",
-      "commit": "349eb107553f051004ac8fb48323ba4e0e804193",
+      "commit": "558baad362af1352fb24c7998d758ba15ed8d581",
       "origins": [
         "mattpocock/skills/skills/engineering/implement/SKILL.md",
         "mattpocock/skills/skills/engineering/implement-spec/SKILL.md"
@@ -1889,8 +1889,8 @@
       "primary_diff": {
         "added": 0,
         "removed": 0,
-        "old_bytes": 699,
-        "new_bytes": 699
+        "old_bytes": 692,
+        "new_bytes": 692
       },
       "changes": {
         "knowledge-base/my-reference/multi-ticket-specs.md": {
@@ -1919,7 +1919,7 @@
       "scripts": [],
       "sync": "copy",
       "description_tokens": 14,
-      "guide_tokens": 173
+      "guide_tokens": 168
     },
     {
       "skill": "engineering/incident-response",
@@ -1957,7 +1957,7 @@
       "status": "extended",
       "registry_status": "extended",
       "comparison_base": "affaan-m/ECC/skills/mcp-server-patterns/SKILL.md",
-      "commit": "5c9d7b2f71b99dfc99c86f7a1cca25ac32156ff9",
+      "commit": "229a81add4eb409e1f2ad102782ebcb6a29530ae",
       "origins": [
         "affaan-m/ECC/skills/mcp-server-patterns/SKILL.md",
         "affaan-m/ECC/docs/capability-surface-selection.md"
@@ -2003,7 +2003,7 @@
       "status": "extended",
       "registry_status": "extended",
       "comparison_base": "mattpocock/skills/skills/engineering/prototype/SKILL.md",
-      "commit": "349eb107553f051004ac8fb48323ba4e0e804193",
+      "commit": "558baad362af1352fb24c7998d758ba15ed8d581",
       "origins": [
         "mattpocock/skills/skills/engineering/prototype/SKILL.md",
         "mattpocock/skills/skills/engineering/prototype/UI.md",
@@ -2065,7 +2065,7 @@
       "status": "extended",
       "registry_status": "extended",
       "comparison_base": "affaan-m/ECC/skills/python-testing/SKILL.md",
-      "commit": "5c9d7b2f71b99dfc99c86f7a1cca25ac32156ff9",
+      "commit": "229a81add4eb409e1f2ad102782ebcb6a29530ae",
       "origins": [
         "affaan-m/ECC/skills/python-testing/SKILL.md"
       ],
@@ -2656,7 +2656,7 @@
       "status": "extended",
       "registry_status": "extended",
       "comparison_base": "mattpocock/skills/skills/engineering/wayfinder/SKILL.md",
-      "commit": "349eb107553f051004ac8fb48323ba4e0e804193",
+      "commit": "558baad362af1352fb24c7998d758ba15ed8d581",
       "origins": [
         "mattpocock/skills/skills/engineering/wayfinder/SKILL.md"
       ],
@@ -2742,7 +2742,7 @@
       "status": "extended",
       "registry_status": "extended",
       "comparison_base": "mattpocock/skills/skills/productivity/grilling/SKILL.md",
-      "commit": "349eb107553f051004ac8fb48323ba4e0e804193",
+      "commit": "558baad362af1352fb24c7998d758ba15ed8d581",
       "origins": [
         "mattpocock/skills/skills/productivity/grilling/SKILL.md"
       ],
@@ -2785,7 +2785,7 @@
       "status": "extended",
       "registry_status": "extended",
       "comparison_base": "mattpocock/skills/skills/productivity/handoff/SKILL.md",
-      "commit": "349eb107553f051004ac8fb48323ba4e0e804193",
+      "commit": "558baad362af1352fb24c7998d758ba15ed8d581",
       "origins": [
         "mattpocock/skills/skills/productivity/handoff/SKILL.md"
       ],
@@ -2856,7 +2856,7 @@
       "status": "patched",
       "registry_status": "adapted",
       "comparison_base": "affaan-m/ECC/skills/agentic-engineering/SKILL.md",
-      "commit": "5c9d7b2f71b99dfc99c86f7a1cca25ac32156ff9",
+      "commit": "229a81add4eb409e1f2ad102782ebcb6a29530ae",
       "origins": [
         "affaan-m/ECC/skills/agentic-engineering/SKILL.md"
       ],
@@ -2950,7 +2950,7 @@
       "status": "extended",
       "registry_status": "extended",
       "comparison_base": "mattpocock/skills/skills/productivity/teach/SKILL.md",
-      "commit": "349eb107553f051004ac8fb48323ba4e0e804193",
+      "commit": "558baad362af1352fb24c7998d758ba15ed8d581",
       "origins": [
         "mattpocock/skills/skills/productivity/teach/SKILL.md",
         "mattpocock/skills/skills/productivity/teach/LEARNING-RECORD-FORMAT.md",
@@ -3007,7 +3007,7 @@
       "status": "extended",
       "registry_status": "extended",
       "comparison_base": "mattpocock/skills/skills/productivity/to-questionnaire/SKILL.md",
-      "commit": "349eb107553f051004ac8fb48323ba4e0e804193",
+      "commit": "558baad362af1352fb24c7998d758ba15ed8d581",
       "origins": [
         "mattpocock/skills/skills/productivity/to-questionnaire/SKILL.md"
       ],
@@ -3080,7 +3080,7 @@
       "status": "extended",
       "registry_status": "extended",
       "comparison_base": "affaan-m/ECC/skills/scientific-thinking-literature-review/SKILL.md",
-      "commit": "5c9d7b2f71b99dfc99c86f7a1cca25ac32156ff9",
+      "commit": "229a81add4eb409e1f2ad102782ebcb6a29530ae",
       "origins": [
         "affaan-m/ECC/skills/scientific-thinking-literature-review/SKILL.md",
         "affaan-m/ECC/skills/scientific-db-openalex-database/SKILL.md",
@@ -3133,7 +3133,7 @@
       "status": "extended",
       "registry_status": "extended",
       "comparison_base": "affaan-m/ECC/skills/deep-research/SKILL.md",
-      "commit": "5c9d7b2f71b99dfc99c86f7a1cca25ac32156ff9",
+      "commit": "229a81add4eb409e1f2ad102782ebcb6a29530ae",
       "origins": [
         "affaan-m/ECC/skills/deep-research/SKILL.md",
         "mattpocock/skills/skills/engineering/research/SKILL.md",
@@ -3187,7 +3187,7 @@
       "status": "extended",
       "registry_status": "extended",
       "comparison_base": "affaan-m/ECC/skills/scientific-thinking-scholar-evaluation/SKILL.md",
-      "commit": "5c9d7b2f71b99dfc99c86f7a1cca25ac32156ff9",
+      "commit": "229a81add4eb409e1f2ad102782ebcb6a29530ae",
       "origins": [
         "affaan-m/ECC/skills/scientific-thinking-scholar-evaluation/SKILL.md"
       ],
@@ -3230,7 +3230,7 @@
       "status": "extended",
       "registry_status": "extended",
       "comparison_base": "affaan-m/ECC/skills/agent-architecture-audit/SKILL.md",
-      "commit": "5c9d7b2f71b99dfc99c86f7a1cca25ac32156ff9",
+      "commit": "229a81add4eb409e1f2ad102782ebcb6a29530ae",
       "origins": [
         "affaan-m/ECC/skills/agent-architecture-audit/SKILL.md"
       ],
@@ -3273,7 +3273,7 @@
       "status": "extended",
       "registry_status": "extended",
       "comparison_base": "affaan-m/ECC/skills/agent-eval/SKILL.md",
-      "commit": "5c9d7b2f71b99dfc99c86f7a1cca25ac32156ff9",
+      "commit": "229a81add4eb409e1f2ad102782ebcb6a29530ae",
       "origins": [
         "affaan-m/ECC/skills/agent-eval/SKILL.md"
       ],
@@ -3323,7 +3323,7 @@
       "status": "extended",
       "registry_status": "extended",
       "comparison_base": "affaan-m/ECC/skills/eval-harness/SKILL.md",
-      "commit": "5c9d7b2f71b99dfc99c86f7a1cca25ac32156ff9",
+      "commit": "229a81add4eb409e1f2ad102782ebcb6a29530ae",
       "origins": [
         "affaan-m/ECC/skills/eval-harness/SKILL.md"
       ],
@@ -3373,7 +3373,7 @@
       "status": "extended",
       "registry_status": "extended",
       "comparison_base": "affaan-m/ECC/skills/deployment-patterns/SKILL.md",
-      "commit": "5c9d7b2f71b99dfc99c86f7a1cca25ac32156ff9",
+      "commit": "229a81add4eb409e1f2ad102782ebcb6a29530ae",
       "origins": [
         "affaan-m/ECC/skills/deployment-patterns/SKILL.md"
       ],
@@ -3416,7 +3416,7 @@
       "status": "extended",
       "registry_status": "extended",
       "comparison_base": "affaan-m/ECC/skills/docker-patterns/SKILL.md",
-      "commit": "5c9d7b2f71b99dfc99c86f7a1cca25ac32156ff9",
+      "commit": "229a81add4eb409e1f2ad102782ebcb6a29530ae",
       "origins": [
         "affaan-m/ECC/skills/docker-patterns/SKILL.md"
       ],
@@ -3473,7 +3473,7 @@
       "status": "extended",
       "registry_status": "extended",
       "comparison_base": "affaan-m/ECC/skills/homelab-network-setup/SKILL.md",
-      "commit": "5c9d7b2f71b99dfc99c86f7a1cca25ac32156ff9",
+      "commit": "229a81add4eb409e1f2ad102782ebcb6a29530ae",
       "origins": [
         "affaan-m/ECC/skills/homelab-network-setup/SKILL.md",
         "affaan-m/ECC/skills/homelab-network-readiness/SKILL.md"
@@ -3510,7 +3510,7 @@
       "status": "upstream",
       "registry_status": "unchanged",
       "comparison_base": "affaan-m/ECC/skills/homelab-pihole-dns/SKILL.md",
-      "commit": "5c9d7b2f71b99dfc99c86f7a1cca25ac32156ff9",
+      "commit": "229a81add4eb409e1f2ad102782ebcb6a29530ae",
       "origins": [
         "affaan-m/ECC/skills/homelab-pihole-dns/SKILL.md"
       ],
@@ -3538,7 +3538,7 @@
       "status": "upstream",
       "registry_status": "unchanged",
       "comparison_base": "affaan-m/ECC/skills/homelab-vlan-segmentation/SKILL.md",
-      "commit": "5c9d7b2f71b99dfc99c86f7a1cca25ac32156ff9",
+      "commit": "229a81add4eb409e1f2ad102782ebcb6a29530ae",
       "origins": [
         "affaan-m/ECC/skills/homelab-vlan-segmentation/SKILL.md"
       ],
@@ -3566,7 +3566,7 @@
       "status": "upstream",
       "registry_status": "unchanged",
       "comparison_base": "affaan-m/ECC/skills/homelab-wireguard-vpn/SKILL.md",
-      "commit": "5c9d7b2f71b99dfc99c86f7a1cca25ac32156ff9",
+      "commit": "229a81add4eb409e1f2ad102782ebcb6a29530ae",
       "origins": [
         "affaan-m/ECC/skills/homelab-wireguard-vpn/SKILL.md"
       ],
@@ -3594,7 +3594,7 @@
       "status": "extended",
       "registry_status": "extended",
       "comparison_base": "affaan-m/ECC/skills/kubernetes-patterns/SKILL.md",
-      "commit": "5c9d7b2f71b99dfc99c86f7a1cca25ac32156ff9",
+      "commit": "229a81add4eb409e1f2ad102782ebcb6a29530ae",
       "origins": [
         "affaan-m/ECC/skills/kubernetes-patterns/SKILL.md",
         "affaan-m/ECC/skills/kubernetes-patterns/references/kubectl-debugging.md",
@@ -3665,7 +3665,7 @@
       "status": "extended",
       "registry_status": "extended",
       "comparison_base": "affaan-m/ECC/skills/network-config-validation/SKILL.md",
-      "commit": "5c9d7b2f71b99dfc99c86f7a1cca25ac32156ff9",
+      "commit": "229a81add4eb409e1f2ad102782ebcb6a29530ae",
       "origins": [
         "affaan-m/ECC/skills/network-config-validation/SKILL.md"
       ],
@@ -3708,7 +3708,7 @@
       "status": "extended",
       "registry_status": "extended",
       "comparison_base": "affaan-m/ECC/skills/network-interface-health/SKILL.md",
-      "commit": "5c9d7b2f71b99dfc99c86f7a1cca25ac32156ff9",
+      "commit": "229a81add4eb409e1f2ad102782ebcb6a29530ae",
       "origins": [
         "affaan-m/ECC/skills/network-interface-health/SKILL.md"
       ],
@@ -3751,7 +3751,7 @@
       "status": "extended",
       "registry_status": "extended",
       "comparison_base": "affaan-m/ECC/skills/terraform-patterns/SKILL.md",
-      "commit": "5c9d7b2f71b99dfc99c86f7a1cca25ac32156ff9",
+      "commit": "229a81add4eb409e1f2ad102782ebcb6a29530ae",
       "origins": [
         "affaan-m/ECC/skills/terraform-patterns/SKILL.md"
       ],
@@ -3794,7 +3794,7 @@
       "status": "extended",
       "registry_status": "extended",
       "comparison_base": "affaan-m/ECC/skills/blender-motion-state-inspection/SKILL.md",
-      "commit": "5c9d7b2f71b99dfc99c86f7a1cca25ac32156ff9",
+      "commit": "229a81add4eb409e1f2ad102782ebcb6a29530ae",
       "origins": [
         "affaan-m/ECC/skills/blender-motion-state-inspection/SKILL.md"
       ],
@@ -3844,7 +3844,7 @@
       "status": "extended",
       "registry_status": "extended",
       "comparison_base": "affaan-m/ECC/skills/manim-video/SKILL.md",
-      "commit": "5c9d7b2f71b99dfc99c86f7a1cca25ac32156ff9",
+      "commit": "229a81add4eb409e1f2ad102782ebcb6a29530ae",
       "origins": [
         "affaan-m/ECC/skills/manim-video/SKILL.md",
         "affaan-m/ECC/skills/manim-video/assets/network_graph_scene.py"
@@ -3890,7 +3890,7 @@
       "status": "extended",
       "registry_status": "extended",
       "comparison_base": "affaan-m/ECC/skills/remotion-video-creation/SKILL.md",
-      "commit": "5c9d7b2f71b99dfc99c86f7a1cca25ac32156ff9",
+      "commit": "229a81add4eb409e1f2ad102782ebcb6a29530ae",
       "origins": [
         "affaan-m/ECC/skills/remotion-video-creation/SKILL.md",
         "affaan-m/ECC/skills/remotion-video-creation/rules/3d.md",
@@ -3993,7 +3993,7 @@
       "status": "extended",
       "registry_status": "extended",
       "comparison_base": "affaan-m/ECC/skills/video-editing/SKILL.md",
-      "commit": "5c9d7b2f71b99dfc99c86f7a1cca25ac32156ff9",
+      "commit": "229a81add4eb409e1f2ad102782ebcb6a29530ae",
       "origins": [
         "affaan-m/ECC/skills/video-editing/SKILL.md",
         "affaan-m/ECC/skills/video-editing/assets/fusion/ito-v28/README.md",
@@ -4050,7 +4050,7 @@
       "status": "extended",
       "registry_status": "extended",
       "comparison_base": "affaan-m/ECC/skills/agent-security-hardening/SKILL.md",
-      "commit": "5c9d7b2f71b99dfc99c86f7a1cca25ac32156ff9",
+      "commit": "229a81add4eb409e1f2ad102782ebcb6a29530ae",
       "origins": [
         "affaan-m/ECC/skills/agent-security-hardening/SKILL.md"
       ],
@@ -4093,7 +4093,7 @@
       "status": "extended",
       "registry_status": "extended",
       "comparison_base": "affaan-m/ECC/skills/mcp-dependency-review/SKILL.md",
-      "commit": "5c9d7b2f71b99dfc99c86f7a1cca25ac32156ff9",
+      "commit": "229a81add4eb409e1f2ad102782ebcb6a29530ae",
       "origins": [
         "affaan-m/ECC/skills/mcp-dependency-review/SKILL.md"
       ],
@@ -4136,7 +4136,7 @@
       "status": "extended",
       "registry_status": "extended",
       "comparison_base": "affaan-m/ECC/skills/security-review/SKILL.md",
-      "commit": "5c9d7b2f71b99dfc99c86f7a1cca25ac32156ff9",
+      "commit": "229a81add4eb409e1f2ad102782ebcb6a29530ae",
       "origins": [
         "affaan-m/ECC/skills/security-review/SKILL.md",
         "affaan-m/ECC/skills/security-review/cloud-infrastructure-security.md",
@@ -4190,7 +4190,7 @@
       "status": "extended",
       "registry_status": "extended",
       "comparison_base": "google-labs-code/stitch-skills/plugins/stitch-design/skills/extract-design-md/SKILL.md",
-      "commit": "10b1e077b1f59054af29a3bce87988741f4784e3",
+      "commit": "5f0a59a4b58fd4e1eac60b95447bfb8005412902",
       "origins": [
         "google-labs-code/stitch-skills/plugins/stitch-design/skills/extract-design-md/SKILL.md",
         "google-labs-code/stitch-skills/plugins/stitch-design/skills/extract-design-md/references/angular.md",

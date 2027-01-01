@@ -36,7 +36,7 @@
       "status": "extended",
       "path": "cowork-plugin-management/skills/create-cowork-plugin/SKILL.md",
       "source_urls": [
-        "https://github.com/affaan-m/ECC/blob/5c9d7b2f71b99dfc99c86f7a1cca25ac32156ff9/skills/skill-host-compat/SKILL.md"
+        "https://github.com/affaan-m/ECC/blob/229a81add4eb409e1f2ad102782ebcb6a29530ae/skills/skill-host-compat/SKILL.md"
       ],
       "sha256": "9e9b71e8bc0787ab33f26a791046c423935c2ee911c47fada3ff53afed64597d",
       "base_sha256": "4769717426502a5517ae9d512095b49c223cccb0223e20268dfa6a44ef18ab94",
@@ -51,7 +51,7 @@
       "path": "cowork-plugin-management/skills/retro/SKILL.md",
       "status": "extended",
       "source_urls": [
-        "https://github.com/mattpocock/skills/blob/349eb107553f051004ac8fb48323ba4e0e804193/skills/engineering/retro/SKILL.md"
+        "https://github.com/mattpocock/skills/blob/558baad362af1352fb24c7998d758ba15ed8d581/skills/engineering/retro/SKILL.md"
       ],
       "base_sha256": "627dbb53d8d985bac9c0b13013e0f343ae975edd8ab0a213f6a18c649f2ff0e1",
       "manual": true,
@@ -67,7 +67,7 @@
       "path": "cowork-plugin-management/skills/skill-stocktake/SKILL.md",
       "status": "extended",
       "source_urls": [
-        "https://github.com/affaan-m/ECC/blob/5c9d7b2f71b99dfc99c86f7a1cca25ac32156ff9/skills/skill-stocktake/SKILL.md"
+        "https://github.com/affaan-m/ECC/blob/229a81add4eb409e1f2ad102782ebcb6a29530ae/skills/skill-stocktake/SKILL.md"
       ],
       "base_sha256": null,
       "manual": true,
@@ -85,7 +85,7 @@
       "status": "extended",
       "path": "cowork-plugin-management/skills/writing-for-agents/SKILL.md",
       "source_urls": [
-        "https://github.com/mattpocock/skills/blob/349eb107553f051004ac8fb48323ba4e0e804193/skills/productivity/writing-for-agents/SKILL.md"
+        "https://github.com/mattpocock/skills/blob/558baad362af1352fb24c7998d758ba15ed8d581/skills/productivity/writing-for-agents/SKILL.md"
       ],
       "sha256": "718ec2c6387133518199632f7033c712464575015f4871043aedcbd487c5fbea",
       "base_sha256": "551adca942227b44192edba88acd4e8db911f0121ce58ad16944ccf6a896a74a",
@@ -184,8 +184,8 @@
       "status": "extended",
       "path": "data/skills/machine-learning/SKILL.md",
       "source_urls": [
-        "https://github.com/affaan-m/ECC/blob/5c9d7b2f71b99dfc99c86f7a1cca25ac32156ff9/skills/mle-workflow/SKILL.md",
-        "https://github.com/affaan-m/ECC/blob/5c9d7b2f71b99dfc99c86f7a1cca25ac32156ff9/skills/ml-adoption-playbook/SKILL.md"
+        "https://github.com/affaan-m/ECC/blob/229a81add4eb409e1f2ad102782ebcb6a29530ae/skills/mle-workflow/SKILL.md",
+        "https://github.com/affaan-m/ECC/blob/229a81add4eb409e1f2ad102782ebcb6a29530ae/skills/ml-adoption-playbook/SKILL.md"
       ],
       "sha256": "68be40ef6a5b3c92d36ddd143a68bde22ad4333398ea94e8f1fd057cd4066bb7",
       "base_sha256": "1512911499380652a5b38ec5da9a749985cdb46ebbd8d7517f296e5701699588",
@@ -205,7 +205,7 @@
       "status": "extended",
       "path": "data/skills/pytorch-patterns/SKILL.md",
       "source_urls": [
-        "https://github.com/affaan-m/ECC/blob/5c9d7b2f71b99dfc99c86f7a1cca25ac32156ff9/skills/pytorch-patterns/SKILL.md"
+        "https://github.com/affaan-m/ECC/blob/229a81add4eb409e1f2ad102782ebcb6a29530ae/skills/pytorch-patterns/SKILL.md"
       ],
       "sha256": "1fe2ff26302c8aff30dbba37e08972a03ea2e0f0ddb6256842bee7568fafc5c7",
       "base_sha256": null,
@@ -223,7 +223,7 @@
       "status": "extended",
       "path": "data/skills/recsys-pipeline-architect/SKILL.md",
       "source_urls": [
-        "https://github.com/affaan-m/ECC/blob/5c9d7b2f71b99dfc99c86f7a1cca25ac32156ff9/skills/recsys-pipeline-architect/SKILL.md"
+        "https://github.com/affaan-m/ECC/blob/229a81add4eb409e1f2ad102782ebcb6a29530ae/skills/recsys-pipeline-architect/SKILL.md"
       ],
       "sha256": "f3aca127dfbd47eed6427372f4638da5756bec0e8d6b5c92695a78a166a2088c",
       "base_sha256": "309fe65f0ffdb44b62005c63ab9f460ddbe813f994e010316f7a2e55fc52e436",
@@ -264,7 +264,7 @@
       "path": "data/skills/structured-text-extraction/SKILL.md",
       "status": "extended",
       "source_urls": [
-        "https://github.com/affaan-m/ECC/blob/5c9d7b2f71b99dfc99c86f7a1cca25ac32156ff9/skills/regex-vs-llm-structured-text/SKILL.md"
+        "https://github.com/affaan-m/ECC/blob/229a81add4eb409e1f2ad102782ebcb6a29530ae/skills/regex-vs-llm-structured-text/SKILL.md"
       ],
       "base_sha256": null,
       "sha256": "7ac68c8014d4bb5c0f6a408b029588719113acc7539b601dab2221acca564913",
@@ -282,8 +282,8 @@
       "status": "extended",
       "path": "data/skills/validate-data/SKILL.md",
       "source_urls": [
-        "https://github.com/affaan-m/ECC/blob/5c9d7b2f71b99dfc99c86f7a1cca25ac32156ff9/skills/metric-reconciliation/SKILL.md",
-        "https://github.com/affaan-m/ECC/blob/5c9d7b2f71b99dfc99c86f7a1cca25ac32156ff9/skills/metric-reconciliation/scripts/bridge_check.py"
+        "https://github.com/affaan-m/ECC/blob/229a81add4eb409e1f2ad102782ebcb6a29530ae/skills/metric-reconciliation/SKILL.md",
+        "https://github.com/affaan-m/ECC/blob/229a81add4eb409e1f2ad102782ebcb6a29530ae/skills/metric-reconciliation/scripts/bridge_check.py"
       ],
       "sha256": "d869d4ce7669c02fdbb0e5f0215346bdd31fab2aac709dab08154cf994d664f5",
       "base_sha256": "1e424822043480375b80aef9416227b1c8083af749ca536568716265f79ca54b",
@@ -298,7 +298,7 @@
       "status": "extended",
       "path": "data/skills/validate-model/SKILL.md",
       "source_urls": [
-        "https://github.com/affaan-m/ECC/blob/5c9d7b2f71b99dfc99c86f7a1cca25ac32156ff9/skills/mle-workflow/SKILL.md"
+        "https://github.com/affaan-m/ECC/blob/229a81add4eb409e1f2ad102782ebcb6a29530ae/skills/mle-workflow/SKILL.md"
       ],
       "sha256": "4f7d1e9c8a5c9415c03f14b3e36e9b513b761d01886a7e5f5d46a957bf6c7de5",
       "base_sha256": "d56ff3089712ca4694eb60fb1c7c349fe52ea4bb018b1e025610d8a68898f6c0",
@@ -326,7 +326,7 @@
       "status": "extended",
       "path": "design/skills/accessibility-review/SKILL.md",
       "source_urls": [
-        "https://github.com/affaan-m/ECC/blob/5c9d7b2f71b99dfc99c86f7a1cca25ac32156ff9/skills/accessibility/SKILL.md"
+        "https://github.com/affaan-m/ECC/blob/229a81add4eb409e1f2ad102782ebcb6a29530ae/skills/accessibility/SKILL.md"
       ],
       "sha256": "0313bd6a830e501f722ac586dac8928678b3097a95450f9aa533b9eb582c385d",
       "base_sha256": "ef42982af0d51238dda2ab16d08626712891bdd41864876c32d1e7b13fb3124f",
@@ -372,7 +372,7 @@
       "status": "extended",
       "path": "design/skills/frontend-design-direction/SKILL.md",
       "source_urls": [
-        "https://github.com/affaan-m/ECC/blob/5c9d7b2f71b99dfc99c86f7a1cca25ac32156ff9/skills/frontend-design-direction/SKILL.md"
+        "https://github.com/affaan-m/ECC/blob/229a81add4eb409e1f2ad102782ebcb6a29530ae/skills/frontend-design-direction/SKILL.md"
       ],
       "sha256": "dc34645f8f62bb1953d4ca606cd2b286106cba3d0796f47a921def2769dac538",
       "base_sha256": null,
@@ -386,7 +386,7 @@
       "status": "unchanged",
       "path": "design/skills/motion-foundations/SKILL.md",
       "source_urls": [
-        "https://github.com/affaan-m/ECC/blob/5c9d7b2f71b99dfc99c86f7a1cca25ac32156ff9/skills/motion-foundations/SKILL.md"
+        "https://github.com/affaan-m/ECC/blob/229a81add4eb409e1f2ad102782ebcb6a29530ae/skills/motion-foundations/SKILL.md"
       ],
       "sha256": "ac0dd6de088e8cf2bff57230b365469e893c5f3a9578815a7f113689d0401972",
       "base_sha256": null,
@@ -399,7 +399,7 @@
       "status": "unchanged",
       "path": "design/skills/motion-patterns/SKILL.md",
       "source_urls": [
-        "https://github.com/affaan-m/ECC/blob/5c9d7b2f71b99dfc99c86f7a1cca25ac32156ff9/skills/motion-patterns/SKILL.md"
+        "https://github.com/affaan-m/ECC/blob/229a81add4eb409e1f2ad102782ebcb6a29530ae/skills/motion-patterns/SKILL.md"
       ],
       "sha256": "9d78bcd2c3b52abdb6fb29162f289b9c709547de264ad064b12e00bedb031907",
       "base_sha256": null,
@@ -412,7 +412,7 @@
       "status": "unchanged",
       "path": "design/skills/motion-advanced/SKILL.md",
       "source_urls": [
-        "https://github.com/affaan-m/ECC/blob/5c9d7b2f71b99dfc99c86f7a1cca25ac32156ff9/skills/motion-advanced/SKILL.md"
+        "https://github.com/affaan-m/ECC/blob/229a81add4eb409e1f2ad102782ebcb6a29530ae/skills/motion-advanced/SKILL.md"
       ],
       "sha256": "1ee09b942bf328ffa97148bed838ecc8789c1891ca441abccdca52b4c47a9742",
       "base_sha256": null,
@@ -458,7 +458,7 @@
       "status": "extended",
       "path": "engineering/skills/api-design/SKILL.md",
       "source_urls": [
-        "https://github.com/affaan-m/ECC/blob/5c9d7b2f71b99dfc99c86f7a1cca25ac32156ff9/skills/api-design/SKILL.md"
+        "https://github.com/affaan-m/ECC/blob/229a81add4eb409e1f2ad102782ebcb6a29530ae/skills/api-design/SKILL.md"
       ],
       "sha256": "d5501086593597d381dbca732f2b1a49ad78323ddc9a4a807b09137951095b1e",
       "base_sha256": null,
@@ -473,7 +473,7 @@
       "status": "extended",
       "path": "engineering/skills/architecture/SKILL.md",
       "source_urls": [
-        "https://github.com/affaan-m/ECC/blob/5c9d7b2f71b99dfc99c86f7a1cca25ac32156ff9/skills/architecture-decision-records/SKILL.md",
+        "https://github.com/affaan-m/ECC/blob/229a81add4eb409e1f2ad102782ebcb6a29530ae/skills/architecture-decision-records/SKILL.md",
         "https://github.com/mattpocock/skills/blob/349eb107553f051004ac8fb48323ba4e0e804193/skills/engineering/domain-modeling/SKILL.md"
       ],
       "sha256": "4cafebc408e68d95479125dcfc4c62acfae6ab23243a3988c487cbdcd5487468",
@@ -487,7 +487,7 @@
       "status": "extended",
       "path": "engineering/skills/benchmark/SKILL.md",
       "source_urls": [
-        "https://github.com/affaan-m/ECC/blob/5c9d7b2f71b99dfc99c86f7a1cca25ac32156ff9/skills/benchmark/SKILL.md"
+        "https://github.com/affaan-m/ECC/blob/229a81add4eb409e1f2ad102782ebcb6a29530ae/skills/benchmark/SKILL.md"
       ],
       "sha256": "d6397335f38f6a9fb3dee81f45cfc99c424ee02bc3bea5cb3714ac4cc8f7c71c",
       "base_sha256": "58e34c3ccf60ee5155e3db74357b73770015a7aad3594649b6758ba8375ab6ff",
@@ -501,10 +501,10 @@
       "status": "extended",
       "path": "engineering/skills/code-review/SKILL.md",
       "source_urls": [
-        "https://github.com/mattpocock/skills/blob/349eb107553f051004ac8fb48323ba4e0e804193/skills/engineering/code-review/SKILL.md",
-        "https://github.com/affaan-m/ECC/blob/5c9d7b2f71b99dfc99c86f7a1cca25ac32156ff9/skills/change-impact/SKILL.md",
-        "https://github.com/affaan-m/ECC/blob/5c9d7b2f71b99dfc99c86f7a1cca25ac32156ff9/skills/postgres-patterns/SKILL.md",
-        "https://github.com/affaan-m/ECC/blob/5c9d7b2f71b99dfc99c86f7a1cca25ac32156ff9/skills/python-patterns/SKILL.md"
+        "https://github.com/mattpocock/skills/blob/558baad362af1352fb24c7998d758ba15ed8d581/skills/engineering/code-review/SKILL.md",
+        "https://github.com/affaan-m/ECC/blob/229a81add4eb409e1f2ad102782ebcb6a29530ae/skills/change-impact/SKILL.md",
+        "https://github.com/affaan-m/ECC/blob/229a81add4eb409e1f2ad102782ebcb6a29530ae/skills/postgres-patterns/SKILL.md",
+        "https://github.com/affaan-m/ECC/blob/229a81add4eb409e1f2ad102782ebcb6a29530ae/skills/python-patterns/SKILL.md"
       ],
       "sha256": "bff1ed501e4f7e6777ced274688027cba87336bb76d6d42580ccf3f4912c40a4",
       "base_sha256": "6303932f1b301c614a6f5a0099cd87a19e1cd1b7cbfa1a1e11e996edbca6426b",
@@ -519,8 +519,8 @@
       "status": "unchanged",
       "path": "engineering/skills/pr/SKILL.md",
       "source_urls": [
-        "https://github.com/mattpocock/skills/blob/349eb107553f051004ac8fb48323ba4e0e804193/skills/engineering/pr/SKILL.md",
-        "https://github.com/mattpocock/skills/blob/349eb107553f051004ac8fb48323ba4e0e804193/skills/engineering/pr/CREDITS.md",
+        "https://github.com/mattpocock/skills/blob/558baad362af1352fb24c7998d758ba15ed8d581/skills/engineering/pr/SKILL.md",
+        "https://github.com/mattpocock/skills/blob/558baad362af1352fb24c7998d758ba15ed8d581/skills/engineering/pr/CREDITS.md",
         "https://github.com/humanlayer/skills/blob/4d69d20f6e9b57b4fcf0d501ccfb1be961f0f329/plugins/show-me/skills/show-me/SKILL.md"
       ],
       "sha256": "ab63f1cf78647389edcd386c9427c5dfca27ed2836930c24773ffee834c19bcd",
@@ -535,7 +535,7 @@
       "status": "unchanged",
       "path": "engineering/skills/conventional-commit-review/SKILL.md",
       "source_urls": [
-        "https://github.com/affaan-m/ECC/blob/5c9d7b2f71b99dfc99c86f7a1cca25ac32156ff9/skills/conventional-commit-review/SKILL.md"
+        "https://github.com/affaan-m/ECC/blob/229a81add4eb409e1f2ad102782ebcb6a29530ae/skills/conventional-commit-review/SKILL.md"
       ],
       "sha256": "c81397a4bfc2ec66986aae7a4dff5a02f78c519bc9774a80778fa9055e7fa2fe",
       "base_sha256": null,
@@ -548,7 +548,7 @@
       "status": "extended",
       "path": "engineering/skills/contract-first/SKILL.md",
       "source_urls": [
-        "https://github.com/affaan-m/ECC/blob/5c9d7b2f71b99dfc99c86f7a1cca25ac32156ff9/skills/contract-first/SKILL.md"
+        "https://github.com/affaan-m/ECC/blob/229a81add4eb409e1f2ad102782ebcb6a29530ae/skills/contract-first/SKILL.md"
       ],
       "sha256": "c55fb6dbac1ab1c3b97a523ada26620998cb5cbcbae2d33fd08b93606e4a781d",
       "base_sha256": null,
@@ -561,7 +561,7 @@
       "status": "extended",
       "path": "engineering/skills/database-migrations/SKILL.md",
       "source_urls": [
-        "https://github.com/affaan-m/ECC/blob/5c9d7b2f71b99dfc99c86f7a1cca25ac32156ff9/skills/database-migrations/SKILL.md"
+        "https://github.com/affaan-m/ECC/blob/229a81add4eb409e1f2ad102782ebcb6a29530ae/skills/database-migrations/SKILL.md"
       ],
       "sha256": "c212049b2fb5984da2134f1c4943652deb9b8804dd0282492ebe570caea5c527",
       "base_sha256": null,
@@ -577,7 +577,7 @@
       "status": "extended",
       "path": "engineering/skills/debug/SKILL.md",
       "source_urls": [
-        "https://github.com/mattpocock/skills/blob/349eb107553f051004ac8fb48323ba4e0e804193/skills/engineering/diagnosing-bugs/SKILL.md"
+        "https://github.com/mattpocock/skills/blob/558baad362af1352fb24c7998d758ba15ed8d581/skills/engineering/diagnosing-bugs/SKILL.md"
       ],
       "sha256": "fd7b43f0d4683f2a22784dc91006c82ce4b52f10a69ce95dcf9eb28cecd6c616",
       "base_sha256": "e50bb92cbcb2715139f3a3cb9ff282a8f0f9ae794f8f35d81338654e2601d32a",
@@ -590,7 +590,7 @@
       "status": "extended",
       "path": "engineering/skills/deploy-checklist/SKILL.md",
       "source_urls": [
-        "https://github.com/affaan-m/ECC/blob/5c9d7b2f71b99dfc99c86f7a1cca25ac32156ff9/skills/canary-watch/SKILL.md"
+        "https://github.com/affaan-m/ECC/blob/229a81add4eb409e1f2ad102782ebcb6a29530ae/skills/canary-watch/SKILL.md"
       ],
       "sha256": "2e4430072a426e6564a026e57656c2600620e609d5a50e4dfa1e0fdd1ced7364",
       "base_sha256": "85ca53dc471970e3e12c36ec814ebf5f6cb9419016c55adb05ff34789bae3be9",
@@ -603,7 +603,7 @@
       "status": "extended",
       "path": "engineering/skills/documentation/SKILL.md",
       "source_urls": [
-        "https://github.com/affaan-m/ECC/blob/5c9d7b2f71b99dfc99c86f7a1cca25ac32156ff9/skills/codebase-onboarding/SKILL.md"
+        "https://github.com/affaan-m/ECC/blob/229a81add4eb409e1f2ad102782ebcb6a29530ae/skills/codebase-onboarding/SKILL.md"
       ],
       "sha256": "8ac17ae74a619614b4a3124d3861ee5641a2b02a0680feb4d1909a1af4ce1a3a",
       "base_sha256": "1d469418f786a05be83d2a05f04d68788aeed584d13863a650f5ad73c6c4cf50",
@@ -616,14 +616,14 @@
       "status": "extended",
       "path": "engineering/skills/implement/SKILL.md",
       "source_urls": [
-        "https://github.com/mattpocock/skills/blob/349eb107553f051004ac8fb48323ba4e0e804193/skills/engineering/implement/SKILL.md",
-        "https://github.com/mattpocock/skills/blob/349eb107553f051004ac8fb48323ba4e0e804193/skills/engineering/implement-spec/SKILL.md"
+        "https://github.com/mattpocock/skills/blob/558baad362af1352fb24c7998d758ba15ed8d581/skills/engineering/implement/SKILL.md",
+        "https://github.com/mattpocock/skills/blob/558baad362af1352fb24c7998d758ba15ed8d581/skills/engineering/implement-spec/SKILL.md"
       ],
-      "sha256": "8985000d99a4634448f5c82000ef67e65aee9502355a9b90d0b4bc45207b3edb",
+      "sha256": "0e058861263cb768724e3bbe1a768e10e414268a3a3c617911cd9a8674f6ab69",
       "base_sha256": null,
       "manual": true,
       "files": {
-        "SKILL.md": "8985000d99a4634448f5c82000ef67e65aee9502355a9b90d0b4bc45207b3edb",
+        "SKILL.md": "0e058861263cb768724e3bbe1a768e10e414268a3a3c617911cd9a8674f6ab69",
         "knowledge-base/my-reference/multi-ticket-specs.md": "b99d714f411a6535857f55093190bce57ca2e5ee6b59b72d0554d910471a6507",
         "knowledge-base/my-reference/tdd-fallback.md": "86ca7f155dbe9e92ba616c83872734fe15b2f51707dec460ced3d0d1b1ec0c95",
         "knowledge-base/rules/leave-commits-to-the-user.md": "6e186a05e8a218fca267dea9e4941bf0a3ec80c1587c26fa8f7c6945d53481a9"
@@ -645,7 +645,7 @@
       "status": "extended",
       "path": "engineering/skills/mcp-server-patterns/SKILL.md",
       "source_urls": [
-        "https://github.com/affaan-m/ECC/blob/5c9d7b2f71b99dfc99c86f7a1cca25ac32156ff9/skills/mcp-server-patterns/SKILL.md"
+        "https://github.com/affaan-m/ECC/blob/229a81add4eb409e1f2ad102782ebcb6a29530ae/skills/mcp-server-patterns/SKILL.md"
       ],
       "sha256": "f473642ca7e0a387e759dc9f854f64c08e04798d083e122c31f954c3592732ab",
       "base_sha256": null,
@@ -659,7 +659,7 @@
       "status": "extended",
       "path": "engineering/skills/prototype/SKILL.md",
       "source_urls": [
-        "https://github.com/mattpocock/skills/blob/349eb107553f051004ac8fb48323ba4e0e804193/skills/engineering/prototype/SKILL.md"
+        "https://github.com/mattpocock/skills/blob/558baad362af1352fb24c7998d758ba15ed8d581/skills/engineering/prototype/SKILL.md"
       ],
       "sha256": "ee9508495eecb072c445c22fabe115ae6c42c8094883cba31bb18d7946f213e8",
       "base_sha256": null,
@@ -677,7 +677,7 @@
       "status": "extended",
       "path": "engineering/skills/python-testing/SKILL.md",
       "source_urls": [
-        "https://github.com/affaan-m/ECC/blob/5c9d7b2f71b99dfc99c86f7a1cca25ac32156ff9/skills/python-testing/SKILL.md"
+        "https://github.com/affaan-m/ECC/blob/229a81add4eb409e1f2ad102782ebcb6a29530ae/skills/python-testing/SKILL.md"
       ],
       "sha256": "df5dcc6705d19e03d2f4216269ce8ceda26d693481739b640f33f38f448ae638",
       "base_sha256": "8f8c24020abbf953727c5995abce8aabeb28d2a593cbc39b7e5de36cf5002abd",
@@ -703,9 +703,9 @@
       "status": "extended",
       "path": "engineering/skills/system-design/SKILL.md",
       "source_urls": [
-        "https://github.com/mattpocock/skills/blob/349eb107553f051004ac8fb48323ba4e0e804193/skills/engineering/codebase-design/SKILL.md",
-        "https://github.com/affaan-m/ECC/blob/5c9d7b2f71b99dfc99c86f7a1cca25ac32156ff9/skills/content-hash-cache-pattern/SKILL.md",
-        "https://github.com/affaan-m/ECC/blob/5c9d7b2f71b99dfc99c86f7a1cca25ac32156ff9/skills/search-first/SKILL.md"
+        "https://github.com/mattpocock/skills/blob/558baad362af1352fb24c7998d758ba15ed8d581/skills/engineering/codebase-design/SKILL.md",
+        "https://github.com/affaan-m/ECC/blob/229a81add4eb409e1f2ad102782ebcb6a29530ae/skills/content-hash-cache-pattern/SKILL.md",
+        "https://github.com/affaan-m/ECC/blob/229a81add4eb409e1f2ad102782ebcb6a29530ae/skills/search-first/SKILL.md"
       ],
       "sha256": "5fa89fdd93400e6c4ac93e2d0edeb3c3b79ced6c2833c20c3ff5e578e28e5d13",
       "base_sha256": "8f28eca99f2208872fc2483fcc93326b628f4f73116e91309a95e05da86a0ab5",
@@ -731,9 +731,9 @@
       "status": "extended",
       "path": "engineering/skills/testing-strategy/SKILL.md",
       "source_urls": [
-        "https://github.com/mattpocock/skills/blob/349eb107553f051004ac8fb48323ba4e0e804193/skills/engineering/tdd/SKILL.md",
-        "https://github.com/affaan-m/ECC/blob/5c9d7b2f71b99dfc99c86f7a1cca25ac32156ff9/skills/tdd-workflow/SKILL.md",
-        "https://github.com/affaan-m/ECC/blob/794513ac4b188d2bca645a9e44e258c89c8ba92e/skills/verification-loop/SKILL.md"
+        "https://github.com/mattpocock/skills/blob/558baad362af1352fb24c7998d758ba15ed8d581/skills/engineering/tdd/SKILL.md",
+        "https://github.com/affaan-m/ECC/blob/229a81add4eb409e1f2ad102782ebcb6a29530ae/skills/tdd-workflow/SKILL.md",
+        "https://github.com/affaan-m/ECC/blob/229a81add4eb409e1f2ad102782ebcb6a29530ae/skills/verification-loop/SKILL.md"
       ],
       "sha256": "f481bb6d55cbf9c40f06fdd175b9049431c716540ef850a17b40c2a37ea892c8",
       "base_sha256": "5c5e95830754bbdd838213fa05fc8f07523f591fd558fd3c86031ffd479f7a9e",
@@ -768,7 +768,7 @@
       "status": "extended",
       "path": "enterprise-search/skills/search/SKILL.md",
       "source_urls": [
-        "https://github.com/affaan-m/ECC/blob/5c9d7b2f71b99dfc99c86f7a1cca25ac32156ff9/skills/iterative-retrieval/SKILL.md"
+        "https://github.com/affaan-m/ECC/blob/229a81add4eb409e1f2ad102782ebcb6a29530ae/skills/iterative-retrieval/SKILL.md"
       ],
       "sha256": "51fb3e27baf3839fd5a375edf95a98e8eaa1c10afa28abb6a7eca6660d1a99b4",
       "base_sha256": "5330512ac1f71c4526a7cb8a072902053220a924db052fbace20d584d7cf1d52",
@@ -781,7 +781,7 @@
       "status": "extended",
       "path": "enterprise-search/skills/search-strategy/SKILL.md",
       "source_urls": [
-        "https://github.com/affaan-m/ECC/blob/5c9d7b2f71b99dfc99c86f7a1cca25ac32156ff9/skills/iterative-retrieval/SKILL.md"
+        "https://github.com/affaan-m/ECC/blob/229a81add4eb409e1f2ad102782ebcb6a29530ae/skills/iterative-retrieval/SKILL.md"
       ],
       "sha256": "810d398f9e1b1779e28ae88465a7c683165d8df38a575cab46b6fea38f85dc45",
       "base_sha256": "71d5ba2d219a72d696e079885cba2fb5455ba5da6b1404491f8b945bdd8694c6",
@@ -849,7 +849,7 @@
       "status": "extended",
       "path": "product-management/skills/sprint-planning/SKILL.md",
       "source_urls": [
-        "https://github.com/mattpocock/skills/blob/349eb107553f051004ac8fb48323ba4e0e804193/skills/engineering/to-tickets/SKILL.md"
+        "https://github.com/mattpocock/skills/blob/558baad362af1352fb24c7998d758ba15ed8d581/skills/engineering/to-tickets/SKILL.md"
       ],
       "sha256": "de564b9f229dc367764f95f9de31bf579f69480c3aa0196aa5778ffdc4ac9308",
       "base_sha256": "c078d3f838c783e9ab53ca1a4b4c04dcd7930a55a995731b8c020cd656cb1edd",
@@ -884,7 +884,7 @@
       "status": "extended",
       "path": "product-management/skills/wayfinder/SKILL.md",
       "source_urls": [
-        "https://github.com/mattpocock/skills/blob/349eb107553f051004ac8fb48323ba4e0e804193/skills/engineering/wayfinder/SKILL.md"
+        "https://github.com/mattpocock/skills/blob/558baad362af1352fb24c7998d758ba15ed8d581/skills/engineering/wayfinder/SKILL.md"
       ],
       "sha256": "347b9ce0bb128d729fbd7500584696d65b1f59c61d3ed4e1e2db8eea14e3cb4c",
       "base_sha256": null,
@@ -898,8 +898,8 @@
       "status": "extended",
       "path": "product-management/skills/write-spec/SKILL.md",
       "source_urls": [
-        "https://github.com/mattpocock/skills/blob/349eb107553f051004ac8fb48323ba4e0e804193/skills/engineering/to-spec/SKILL.md",
-        "https://github.com/affaan-m/ECC/blob/5c9d7b2f71b99dfc99c86f7a1cca25ac32156ff9/skills/product-capability/SKILL.md"
+        "https://github.com/mattpocock/skills/blob/558baad362af1352fb24c7998d758ba15ed8d581/skills/engineering/to-spec/SKILL.md",
+        "https://github.com/affaan-m/ECC/blob/229a81add4eb409e1f2ad102782ebcb6a29530ae/skills/product-capability/SKILL.md"
       ],
       "sha256": "cd195a68b873e0644d173c0fd1b51d8dad94c889fcc0124c5b1a52152282ffc9",
       "base_sha256": "ca6670913878b4ac4582727562bfced5271492a5a800d934f68c9e7bc1cd4dcc",
@@ -912,7 +912,7 @@
       "status": "extended",
       "path": "productivity/skills/decision-interview/SKILL.md",
       "source_urls": [
-        "https://github.com/mattpocock/skills/blob/349eb107553f051004ac8fb48323ba4e0e804193/skills/productivity/grilling/SKILL.md"
+        "https://github.com/mattpocock/skills/blob/558baad362af1352fb24c7998d758ba15ed8d581/skills/productivity/grilling/SKILL.md"
       ],
       "sha256": "1ba7246004b04445183cb7e2b25ba636d73f3228d2d350f08902833fa3a91a88",
       "base_sha256": null,
@@ -926,7 +926,7 @@
       "status": "extended",
       "path": "productivity/skills/handoff/SKILL.md",
       "source_urls": [
-        "https://github.com/mattpocock/skills/blob/349eb107553f051004ac8fb48323ba4e0e804193/skills/productivity/handoff/SKILL.md"
+        "https://github.com/mattpocock/skills/blob/558baad362af1352fb24c7998d758ba15ed8d581/skills/productivity/handoff/SKILL.md"
       ],
       "sha256": "714e3d07bcdbd72d0c6d7eb49155bd2ff57cffb8966aaa678681bb42ac4b5f51",
       "base_sha256": null,
@@ -951,7 +951,7 @@
       "status": "adapted",
       "path": "productivity/skills/planning/SKILL.md",
       "source_urls": [
-        "https://github.com/affaan-m/ECC/blob/5c9d7b2f71b99dfc99c86f7a1cca25ac32156ff9/skills/agentic-engineering/SKILL.md"
+        "https://github.com/affaan-m/ECC/blob/229a81add4eb409e1f2ad102782ebcb6a29530ae/skills/agentic-engineering/SKILL.md"
       ],
       "sha256": "ea0b21f02b5a22d9eabcbbd9028a8b0ba848d5ac2cd321446b98bb6215f16bbe",
       "base_sha256": null,
@@ -986,7 +986,7 @@
       "status": "extended",
       "path": "productivity/skills/teach/SKILL.md",
       "source_urls": [
-        "https://github.com/mattpocock/skills/blob/349eb107553f051004ac8fb48323ba4e0e804193/skills/productivity/teach/SKILL.md"
+        "https://github.com/mattpocock/skills/blob/558baad362af1352fb24c7998d758ba15ed8d581/skills/productivity/teach/SKILL.md"
       ],
       "sha256": "eb3c96ae986ba00963bd2fe71a87ea94ba85c566d5cb37d8265458710009c33f",
       "base_sha256": null,
@@ -1004,7 +1004,7 @@
       "status": "extended",
       "path": "productivity/skills/to-questionnaire/SKILL.md",
       "source_urls": [
-        "https://github.com/mattpocock/skills/blob/349eb107553f051004ac8fb48323ba4e0e804193/skills/productivity/to-questionnaire/SKILL.md"
+        "https://github.com/mattpocock/skills/blob/558baad362af1352fb24c7998d758ba15ed8d581/skills/productivity/to-questionnaire/SKILL.md"
       ],
       "sha256": "ddfb7ab85291abeaa5e74a8d3de9b25c22f8615d34c105f02b4b69bd80fdcc94",
       "base_sha256": null,
@@ -1029,10 +1029,10 @@
       "status": "extended",
       "path": "academic-research/skills/scientific-thinking-literature-review/SKILL.md",
       "source_urls": [
-        "https://github.com/affaan-m/ECC/blob/5c9d7b2f71b99dfc99c86f7a1cca25ac32156ff9/skills/scientific-thinking-literature-review/SKILL.md",
-        "https://github.com/affaan-m/ECC/blob/5c9d7b2f71b99dfc99c86f7a1cca25ac32156ff9/skills/scientific-db-openalex-database/SKILL.md",
-        "https://github.com/affaan-m/ECC/blob/5c9d7b2f71b99dfc99c86f7a1cca25ac32156ff9/skills/scientific-db-pubmed-database/SKILL.md",
-        "https://github.com/affaan-m/ECC/blob/5c9d7b2f71b99dfc99c86f7a1cca25ac32156ff9/skills/scientific-db-uspto-database/SKILL.md"
+        "https://github.com/affaan-m/ECC/blob/229a81add4eb409e1f2ad102782ebcb6a29530ae/skills/scientific-thinking-literature-review/SKILL.md",
+        "https://github.com/affaan-m/ECC/blob/229a81add4eb409e1f2ad102782ebcb6a29530ae/skills/scientific-db-openalex-database/SKILL.md",
+        "https://github.com/affaan-m/ECC/blob/229a81add4eb409e1f2ad102782ebcb6a29530ae/skills/scientific-db-pubmed-database/SKILL.md",
+        "https://github.com/affaan-m/ECC/blob/229a81add4eb409e1f2ad102782ebcb6a29530ae/skills/scientific-db-uspto-database/SKILL.md"
       ],
       "sha256": "66d6aae4c290dd41bc541f4ff8dc26dcc391da7e1f271133cda36914cc25cc32",
       "base_sha256": null,
@@ -1048,9 +1048,9 @@
       "status": "extended",
       "path": "academic-research/skills/deep-research/SKILL.md",
       "source_urls": [
-        "https://github.com/affaan-m/ECC/blob/5c9d7b2f71b99dfc99c86f7a1cca25ac32156ff9/skills/deep-research/SKILL.md",
-        "https://github.com/mattpocock/skills/blob/349eb107553f051004ac8fb48323ba4e0e804193/skills/engineering/research/SKILL.md",
-        "https://github.com/affaan-m/ECC/blob/5c9d7b2f71b99dfc99c86f7a1cca25ac32156ff9/skills/research-ops/SKILL.md"
+        "https://github.com/affaan-m/ECC/blob/229a81add4eb409e1f2ad102782ebcb6a29530ae/skills/deep-research/SKILL.md",
+        "https://github.com/mattpocock/skills/blob/558baad362af1352fb24c7998d758ba15ed8d581/skills/engineering/research/SKILL.md",
+        "https://github.com/affaan-m/ECC/blob/229a81add4eb409e1f2ad102782ebcb6a29530ae/skills/research-ops/SKILL.md"
       ],
       "sha256": "ca02a97ff8cd794c55a1313ab423a6a165fdf2ce59059a73e08f7cfd957b5319",
       "base_sha256": null,
@@ -1066,7 +1066,7 @@
       "status": "extended",
       "path": "academic-research/skills/scholar-evaluation/SKILL.md",
       "source_urls": [
-        "https://github.com/affaan-m/ECC/blob/5c9d7b2f71b99dfc99c86f7a1cca25ac32156ff9/skills/scientific-thinking-scholar-evaluation/SKILL.md"
+        "https://github.com/affaan-m/ECC/blob/229a81add4eb409e1f2ad102782ebcb6a29530ae/skills/scientific-thinking-scholar-evaluation/SKILL.md"
       ],
       "sha256": "c772ed7f56d67a9a14a58fb7658658f082c89653a78da419210cfcd2b88eef9d",
       "base_sha256": null,
@@ -1080,7 +1080,7 @@
       "status": "extended",
       "path": "ai-engineering/skills/agent-architecture-audit/SKILL.md",
       "source_urls": [
-        "https://github.com/affaan-m/ECC/blob/5c9d7b2f71b99dfc99c86f7a1cca25ac32156ff9/skills/agent-architecture-audit/SKILL.md"
+        "https://github.com/affaan-m/ECC/blob/229a81add4eb409e1f2ad102782ebcb6a29530ae/skills/agent-architecture-audit/SKILL.md"
       ],
       "sha256": "44557fc3fc2db720cc4bb49a2cb885b9b9e3d0439525f2069055690458c66311",
       "base_sha256": "64f57e232c3533877403703bc95b3c75df9de23f657899a306f13c703009ff57",
@@ -1094,7 +1094,7 @@
       "status": "extended",
       "path": "ai-engineering/skills/agent-eval/SKILL.md",
       "source_urls": [
-        "https://github.com/affaan-m/ECC/blob/5c9d7b2f71b99dfc99c86f7a1cca25ac32156ff9/skills/agent-eval/SKILL.md"
+        "https://github.com/affaan-m/ECC/blob/229a81add4eb409e1f2ad102782ebcb6a29530ae/skills/agent-eval/SKILL.md"
       ],
       "sha256": "df929d4fa19ae0ec77b0ae2c568714a02878df33aa64d31f6a409c7dc4c3ea49",
       "base_sha256": "57fa683e356b6f5612bc6d7dc101ae39c126e6edf9a48f4ec53afea3e80d7e5d",
@@ -1109,7 +1109,7 @@
       "status": "extended",
       "path": "ai-engineering/skills/eval-harness/SKILL.md",
       "source_urls": [
-        "https://github.com/affaan-m/ECC/blob/5c9d7b2f71b99dfc99c86f7a1cca25ac32156ff9/skills/eval-harness/SKILL.md"
+        "https://github.com/affaan-m/ECC/blob/229a81add4eb409e1f2ad102782ebcb6a29530ae/skills/eval-harness/SKILL.md"
       ],
       "sha256": "d06ba5c16bf874da65099792c03fd6630dd872497488dfa5bbdad7175b80f552",
       "base_sha256": "3a5339a5a80099a5c9d55da9b6c8e05a690f5befc6f78d779c75dd79d818ca07",
@@ -1124,7 +1124,7 @@
       "status": "extended",
       "path": "infrastructure/skills/deployment-patterns/SKILL.md",
       "source_urls": [
-        "https://github.com/affaan-m/ECC/blob/5c9d7b2f71b99dfc99c86f7a1cca25ac32156ff9/skills/deployment-patterns/SKILL.md"
+        "https://github.com/affaan-m/ECC/blob/229a81add4eb409e1f2ad102782ebcb6a29530ae/skills/deployment-patterns/SKILL.md"
       ],
       "sha256": "f0f3f8749311ce33a6a16ff5f5423ba2b7c419b2dcea3a53f0cda39c95c1a9a2",
       "base_sha256": null,
@@ -1138,7 +1138,7 @@
       "status": "extended",
       "path": "infrastructure/skills/docker-patterns/SKILL.md",
       "source_urls": [
-        "https://github.com/affaan-m/ECC/blob/5c9d7b2f71b99dfc99c86f7a1cca25ac32156ff9/skills/docker-patterns/SKILL.md"
+        "https://github.com/affaan-m/ECC/blob/229a81add4eb409e1f2ad102782ebcb6a29530ae/skills/docker-patterns/SKILL.md"
       ],
       "sha256": "c4c7c090e622869596fb5f6e52ecd1ab8f1b2846a0d3cb61beee42f99f9a9128",
       "base_sha256": "c0cedeb9b64d4468f5af3bb0a97659c654f0ceb916acbec867a29dc682dd633f",
@@ -1154,8 +1154,8 @@
       "status": "extended",
       "path": "infrastructure/skills/homelab-network-setup/SKILL.md",
       "source_urls": [
-        "https://github.com/affaan-m/ECC/blob/5c9d7b2f71b99dfc99c86f7a1cca25ac32156ff9/skills/homelab-network-setup/SKILL.md",
-        "https://github.com/affaan-m/ECC/blob/5c9d7b2f71b99dfc99c86f7a1cca25ac32156ff9/skills/homelab-network-readiness/SKILL.md"
+        "https://github.com/affaan-m/ECC/blob/229a81add4eb409e1f2ad102782ebcb6a29530ae/skills/homelab-network-setup/SKILL.md",
+        "https://github.com/affaan-m/ECC/blob/229a81add4eb409e1f2ad102782ebcb6a29530ae/skills/homelab-network-readiness/SKILL.md"
       ],
       "sha256": "8104e87516857c7f773da9aba0dd13b61c3e490913adb4555d036614a9a937be",
       "base_sha256": null,
@@ -1169,7 +1169,7 @@
       "status": "unchanged",
       "path": "infrastructure/skills/homelab-pihole-dns/SKILL.md",
       "source_urls": [
-        "https://github.com/affaan-m/ECC/blob/5c9d7b2f71b99dfc99c86f7a1cca25ac32156ff9/skills/homelab-pihole-dns/SKILL.md"
+        "https://github.com/affaan-m/ECC/blob/229a81add4eb409e1f2ad102782ebcb6a29530ae/skills/homelab-pihole-dns/SKILL.md"
       ],
       "sha256": "23a801545a4839c4fc04dc287e1122cc3913016a116b2cb5c7720e193edfa6c2",
       "base_sha256": null,
@@ -1182,7 +1182,7 @@
       "status": "unchanged",
       "path": "infrastructure/skills/homelab-vlan-segmentation/SKILL.md",
       "source_urls": [
-        "https://github.com/affaan-m/ECC/blob/5c9d7b2f71b99dfc99c86f7a1cca25ac32156ff9/skills/homelab-vlan-segmentation/SKILL.md"
+        "https://github.com/affaan-m/ECC/blob/229a81add4eb409e1f2ad102782ebcb6a29530ae/skills/homelab-vlan-segmentation/SKILL.md"
       ],
       "sha256": "a6e5d6574566881d31e949cc0fad927e1e547d2ebe6f11d1f94f2890ed6ddd5e",
       "base_sha256": null,
@@ -1195,7 +1195,7 @@
       "status": "unchanged",
       "path": "infrastructure/skills/homelab-wireguard-vpn/SKILL.md",
       "source_urls": [
-        "https://github.com/affaan-m/ECC/blob/5c9d7b2f71b99dfc99c86f7a1cca25ac32156ff9/skills/homelab-wireguard-vpn/SKILL.md"
+        "https://github.com/affaan-m/ECC/blob/229a81add4eb409e1f2ad102782ebcb6a29530ae/skills/homelab-wireguard-vpn/SKILL.md"
       ],
       "sha256": "38df424e399549d3ba42d6f50c77554d9a88a46b3bac4dd1436158874535c13c",
       "base_sha256": null,
@@ -1208,7 +1208,7 @@
       "status": "extended",
       "path": "infrastructure/skills/kubernetes-patterns/SKILL.md",
       "source_urls": [
-        "https://github.com/affaan-m/ECC/blob/5c9d7b2f71b99dfc99c86f7a1cca25ac32156ff9/skills/kubernetes-patterns/SKILL.md"
+        "https://github.com/affaan-m/ECC/blob/229a81add4eb409e1f2ad102782ebcb6a29530ae/skills/kubernetes-patterns/SKILL.md"
       ],
       "sha256": "e23e16b78379fa863aabfa2143fd9f87c8df2bbb4bdee0c450c28d00044f94ce",
       "base_sha256": null,
@@ -1230,7 +1230,7 @@
       "status": "extended",
       "path": "infrastructure/skills/network-config-validation/SKILL.md",
       "source_urls": [
-        "https://github.com/affaan-m/ECC/blob/5c9d7b2f71b99dfc99c86f7a1cca25ac32156ff9/skills/network-config-validation/SKILL.md"
+        "https://github.com/affaan-m/ECC/blob/229a81add4eb409e1f2ad102782ebcb6a29530ae/skills/network-config-validation/SKILL.md"
       ],
       "sha256": "933b2cb3c097b1eeb8a01ab6217150ed10baf90272ad86449700c6b4f5757c6c",
       "base_sha256": "08ba871a685d55e14e0866de27eb98a37ebf91dc2d0d06976c4acb4e99f76550",
@@ -1244,7 +1244,7 @@
       "status": "extended",
       "path": "infrastructure/skills/network-interface-health/SKILL.md",
       "source_urls": [
-        "https://github.com/affaan-m/ECC/blob/5c9d7b2f71b99dfc99c86f7a1cca25ac32156ff9/skills/network-interface-health/SKILL.md"
+        "https://github.com/affaan-m/ECC/blob/229a81add4eb409e1f2ad102782ebcb6a29530ae/skills/network-interface-health/SKILL.md"
       ],
       "sha256": "eaa87753f01e9b259a9dfc6cdeaed657e8b13d3cfa9631fa69b5ed4eca93a553",
       "base_sha256": "612cd44e1b80e10dd56f9a2296348cb48882fe24e2435654dae3b6447555e0a3",
@@ -1258,7 +1258,7 @@
       "status": "extended",
       "path": "infrastructure/skills/terraform-patterns/SKILL.md",
       "source_urls": [
-        "https://github.com/affaan-m/ECC/blob/5c9d7b2f71b99dfc99c86f7a1cca25ac32156ff9/skills/terraform-patterns/SKILL.md"
+        "https://github.com/affaan-m/ECC/blob/229a81add4eb409e1f2ad102782ebcb6a29530ae/skills/terraform-patterns/SKILL.md"
       ],
       "sha256": "3bc4f6925940cc4487b41fd63258de4fa30bfd27277fae2fee8af48a4beaed83",
       "base_sha256": null,
@@ -1272,7 +1272,7 @@
       "status": "extended",
       "path": "multimedia/skills/blender-motion-state-inspection/SKILL.md",
       "source_urls": [
-        "https://github.com/affaan-m/ECC/blob/5c9d7b2f71b99dfc99c86f7a1cca25ac32156ff9/skills/blender-motion-state-inspection/SKILL.md"
+        "https://github.com/affaan-m/ECC/blob/229a81add4eb409e1f2ad102782ebcb6a29530ae/skills/blender-motion-state-inspection/SKILL.md"
       ],
       "sha256": "5710bb437fd102540f4a5ef7c87ec426fd3a79206b62132713d7322830e1f69c",
       "base_sha256": "85f6ad9b0a54de1e4f6ff93ae0d681da25ffcdfe1fc67b9e3261fe1b6da11ee5",
@@ -1287,7 +1287,7 @@
       "status": "extended",
       "path": "multimedia/skills/manim-video/SKILL.md",
       "source_urls": [
-        "https://github.com/affaan-m/ECC/blob/5c9d7b2f71b99dfc99c86f7a1cca25ac32156ff9/skills/manim-video/SKILL.md"
+        "https://github.com/affaan-m/ECC/blob/229a81add4eb409e1f2ad102782ebcb6a29530ae/skills/manim-video/SKILL.md"
       ],
       "sha256": "6b5922b167f4e9a6f076de6e8cf7db4aa79ff9f10f38c2517f090554a3c88fe7",
       "base_sha256": "bb890b019664a995ca2bf6c08add444a85099caf4c0085de50e9ad6f62d62d5f",
@@ -1302,7 +1302,7 @@
       "status": "extended",
       "path": "multimedia/skills/remotion-video-creation/SKILL.md",
       "source_urls": [
-        "https://github.com/affaan-m/ECC/blob/5c9d7b2f71b99dfc99c86f7a1cca25ac32156ff9/skills/remotion-video-creation/SKILL.md"
+        "https://github.com/affaan-m/ECC/blob/229a81add4eb409e1f2ad102782ebcb6a29530ae/skills/remotion-video-creation/SKILL.md"
       ],
       "sha256": "8232735beea77fcdb395f7f69128b97b7b3b42305ce4d26e5f8b7364458a8866",
       "base_sha256": null,
@@ -1347,7 +1347,7 @@
       "status": "extended",
       "path": "multimedia/skills/video-editing/SKILL.md",
       "source_urls": [
-        "https://github.com/affaan-m/ECC/blob/5c9d7b2f71b99dfc99c86f7a1cca25ac32156ff9/skills/video-editing/SKILL.md"
+        "https://github.com/affaan-m/ECC/blob/229a81add4eb409e1f2ad102782ebcb6a29530ae/skills/video-editing/SKILL.md"
       ],
       "sha256": "de15371a548d39f6fc63d769b5d8d144c996f51c3f0f7cf6d1e6dd2f9563600e",
       "base_sha256": null,
@@ -1366,7 +1366,7 @@
       "status": "extended",
       "path": "security/skills/agent-security-hardening/SKILL.md",
       "source_urls": [
-        "https://github.com/affaan-m/ECC/blob/5c9d7b2f71b99dfc99c86f7a1cca25ac32156ff9/skills/agent-security-hardening/SKILL.md"
+        "https://github.com/affaan-m/ECC/blob/229a81add4eb409e1f2ad102782ebcb6a29530ae/skills/agent-security-hardening/SKILL.md"
       ],
       "sha256": "c4816c80e492358922f52a64a2fe71ccd26194a8a7493d3d37469d906ac752c1",
       "base_sha256": "0e0895ada90aa8fa085e4257961ebe15f2dff43b843785b1533d4c731186ad81",
@@ -1380,7 +1380,7 @@
       "status": "extended",
       "path": "security/skills/mcp-dependency-review/SKILL.md",
       "source_urls": [
-        "https://github.com/affaan-m/ECC/blob/5c9d7b2f71b99dfc99c86f7a1cca25ac32156ff9/skills/mcp-dependency-review/SKILL.md"
+        "https://github.com/affaan-m/ECC/blob/229a81add4eb409e1f2ad102782ebcb6a29530ae/skills/mcp-dependency-review/SKILL.md"
       ],
       "sha256": "9b71058b1ba31e9031e32454c4ec809157605968e3328576f0ac54d4031f704e",
       "base_sha256": "766536baa981710a85c8f761675f6a57f58600fff42b23ccf6171606180f4c12",
@@ -1394,11 +1394,11 @@
       "status": "extended",
       "path": "security/skills/security-review/SKILL.md",
       "source_urls": [
-        "https://github.com/affaan-m/ECC/blob/5c9d7b2f71b99dfc99c86f7a1cca25ac32156ff9/skills/security-review/SKILL.md",
-        "https://github.com/affaan-m/ECC/blob/5c9d7b2f71b99dfc99c86f7a1cca25ac32156ff9/skills/security-review/cloud-infrastructure-security.md",
-        "https://github.com/affaan-m/ECC/blob/5c9d7b2f71b99dfc99c86f7a1cca25ac32156ff9/skills/django-security/SKILL.md",
-        "https://github.com/affaan-m/ECC/blob/5c9d7b2f71b99dfc99c86f7a1cca25ac32156ff9/skills/laravel-security/SKILL.md",
-        "https://github.com/affaan-m/ECC/blob/5c9d7b2f71b99dfc99c86f7a1cca25ac32156ff9/skills/springboot-security/SKILL.md"
+        "https://github.com/affaan-m/ECC/blob/229a81add4eb409e1f2ad102782ebcb6a29530ae/skills/security-review/SKILL.md",
+        "https://github.com/affaan-m/ECC/blob/229a81add4eb409e1f2ad102782ebcb6a29530ae/skills/security-review/cloud-infrastructure-security.md",
+        "https://github.com/affaan-m/ECC/blob/229a81add4eb409e1f2ad102782ebcb6a29530ae/skills/django-security/SKILL.md",
+        "https://github.com/affaan-m/ECC/blob/229a81add4eb409e1f2ad102782ebcb6a29530ae/skills/laravel-security/SKILL.md",
+        "https://github.com/affaan-m/ECC/blob/229a81add4eb409e1f2ad102782ebcb6a29530ae/skills/springboot-security/SKILL.md"
       ],
       "sha256": "b9e8fec532aee270df810f980eb9b9f5a929bd5c0150c2b907e363e316252903",
       "base_sha256": null,
@@ -1415,7 +1415,7 @@
       "path": "design/skills/extract-design-md/SKILL.md",
       "status": "extended",
       "source_urls": [
-        "https://github.com/google-labs-code/stitch-skills/blob/10b1e077b1f59054af29a3bce87988741f4784e3/plugins/stitch-design/skills/extract-design-md/SKILL.md"
+        "https://github.com/google-labs-code/stitch-skills/blob/5f0a59a4b58fd4e1eac60b95447bfb8005412902/plugins/stitch-design/skills/extract-design-md/SKILL.md"
       ],
       "base_sha256": null,
       "sha256": "a77b1ba47e5cdfab38ede851180f484eb06ecc7925994521b57cd28df5d7724a",

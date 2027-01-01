@@ -86,6 +86,6 @@ SOFTWARE.
 
 ## Adapted guidance in this plugin
 
-- [ai-engineering/agent-architecture-audit](skills/agent-architecture-audit/SKILL.md) — adapted - [ECC · agent-architecture-audit](https://github.com/affaan-m/ECC/blob/5c9d7b2f71b99dfc99c86f7a1cca25ac32156ff9/skills/agent-architecture-audit/SKILL.md)
-- [ai-engineering/agent-eval](skills/agent-eval/SKILL.md) — adapted - [ECC · agent-eval](https://github.com/affaan-m/ECC/blob/5c9d7b2f71b99dfc99c86f7a1cca25ac32156ff9/skills/agent-eval/SKILL.md)
-- [ai-engineering/eval-harness](skills/eval-harness/SKILL.md) — adapted - [ECC · eval-harness](https://github.com/affaan-m/ECC/blob/5c9d7b2f71b99dfc99c86f7a1cca25ac32156ff9/skills/eval-harness/SKILL.md)
+- [ai-engineering/agent-architecture-audit](skills/agent-architecture-audit/SKILL.md) — adapted - [ECC · agent-architecture-audit](https://github.com/affaan-m/ECC/blob/229a81add4eb409e1f2ad102782ebcb6a29530ae/skills/agent-architecture-audit/SKILL.md)
+- [ai-engineering/agent-eval](skills/agent-eval/SKILL.md) — adapted - [ECC · agent-eval](https://github.com/affaan-m/ECC/blob/229a81add4eb409e1f2ad102782ebcb6a29530ae/skills/agent-eval/SKILL.md)
+- [ai-engineering/eval-harness](skills/eval-harness/SKILL.md) — adapted - [ECC · eval-harness](https://github.com/affaan-m/ECC/blob/229a81add4eb409e1f2ad102782ebcb6a29530ae/skills/eval-harness/SKILL.md)
