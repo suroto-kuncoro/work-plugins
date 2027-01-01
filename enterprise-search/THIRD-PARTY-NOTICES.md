@@ -86,5 +86,5 @@ SOFTWARE.
 
 ## Adapted guidance in this plugin
 
-- [enterprise-search/search](skills/search/SKILL.md) — extended - [ECC · iterative-retrieval](https://github.com/affaan-m/ECC/blob/5c9d7b2f71b99dfc99c86f7a1cca25ac32156ff9/skills/iterative-retrieval/SKILL.md)
-- [enterprise-search/search-strategy](skills/search-strategy/SKILL.md) — extended - [ECC · iterative-retrieval](https://github.com/affaan-m/ECC/blob/5c9d7b2f71b99dfc99c86f7a1cca25ac32156ff9/skills/iterative-retrieval/SKILL.md)
+- [enterprise-search/search](skills/search/SKILL.md) — extended - [ECC · iterative-retrieval](https://github.com/affaan-m/ECC/blob/229a81add4eb409e1f2ad102782ebcb6a29530ae/skills/iterative-retrieval/SKILL.md)
+- [enterprise-search/search-strategy](skills/search-strategy/SKILL.md) — extended - [ECC · iterative-retrieval](https://github.com/affaan-m/ECC/blob/229a81add4eb409e1f2ad102782ebcb6a29530ae/skills/iterative-retrieval/SKILL.md)

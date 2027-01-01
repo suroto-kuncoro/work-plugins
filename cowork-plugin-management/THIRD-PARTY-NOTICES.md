@@ -86,7 +86,7 @@ SOFTWARE.
 
 ## Adapted guidance in this plugin
 
-- [cowork-plugin-management/create-cowork-plugin](skills/create-cowork-plugin/SKILL.md) — extended - [ECC · skill-host-compat](https://github.com/affaan-m/ECC/blob/5c9d7b2f71b99dfc99c86f7a1cca25ac32156ff9/skills/skill-host-compat/SKILL.md)
-- [cowork-plugin-management/writing-for-agents](skills/writing-for-agents/SKILL.md) — adapted - [Matt · writing-for-agents](https://github.com/mattpocock/skills/blob/349eb107553f051004ac8fb48323ba4e0e804193/skills/productivity/writing-for-agents/SKILL.md)
-- [cowork-plugin-management/retro](skills/retro/SKILL.md) — adapted — [Matt · retro](https://github.com/mattpocock/skills/blob/349eb107553f051004ac8fb48323ba4e0e804193/skills/engineering/retro/SKILL.md)
-- [cowork-plugin-management/skill-stocktake](skills/skill-stocktake/SKILL.md) — adapted — [ECC · skill-stocktake](https://github.com/affaan-m/ECC/blob/5c9d7b2f71b99dfc99c86f7a1cca25ac32156ff9/skills/skill-stocktake/SKILL.md)
+- [cowork-plugin-management/create-cowork-plugin](skills/create-cowork-plugin/SKILL.md) — extended - [ECC · skill-host-compat](https://github.com/affaan-m/ECC/blob/229a81add4eb409e1f2ad102782ebcb6a29530ae/skills/skill-host-compat/SKILL.md)
+- [cowork-plugin-management/writing-for-agents](skills/writing-for-agents/SKILL.md) — adapted - [Matt · writing-for-agents](https://github.com/mattpocock/skills/blob/558baad362af1352fb24c7998d758ba15ed8d581/skills/productivity/writing-for-agents/SKILL.md)
+- [cowork-plugin-management/retro](skills/retro/SKILL.md) — adapted — [Matt · retro](https://github.com/mattpocock/skills/blob/558baad362af1352fb24c7998d758ba15ed8d581/skills/engineering/retro/SKILL.md)
+- [cowork-plugin-management/skill-stocktake](skills/skill-stocktake/SKILL.md) — adapted — [ECC · skill-stocktake](https://github.com/affaan-m/ECC/blob/229a81add4eb409e1f2ad102782ebcb6a29530ae/skills/skill-stocktake/SKILL.md)
